@@ -1,0 +1,10 @@
+fastapienv/
+
+__pycache__/
+*.pyc
+*.pyo
+
+.env
+.vscode/
+
+.ipynb_checkpoints/
